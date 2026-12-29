@@ -1,4 +1,4 @@
-# Hi, I'm Sarah 👋🏻👩🏼‍💻
+# Hi, I'm Sarah 👋
 
 **Full Stack Software Engineer** with 10+ years building secure, scalable software at enterprise scale, including five years on backend services, APIs, and full-stack delivery, alongside a decade of polished, accessible Apple-platform work. I'm equally at home in a Postgres transaction, a raw socket, and a SwiftUI view.
 
@@ -22,15 +22,17 @@ Built with Go · Postgres · React · Docker · REST · JavaScript
 
 ## 🚀 Shipped to the App Store
 
-**[TossTracker](https://apps.apple.com/app/tosstracker/id6758673916)** is a cornhole scoring app for iPhone, iPad, and Apple Watch that I designed, built, and published to the App Store on my own.
+**[TossTracker](https://apps.apple.com/app/tosstracker/id6758673916)** is a cornhole scoring app for iPhone, iPad, iPhone Duo, and Apple Watch that I designed, built, and published to the App Store on my own.
 
-- Automatic cancellation scoring, round management, and turn order, with undo/redo, resumable in-progress games, and one-tap rematches
+- Automatic cancellation scoring, round management, and turn order, with undo/redo, resumable in-progress games, one-tap rematches, and reusable team names from past games
 - An Apple Watch companion that either mirrors the phone or scores a full game on its own, with single-device ownership and automatic handoff so the two can never disagree, an offline command queue, and a live watch face complication
-- Live Activities and Dynamic Island with scoring buttons right on the Lock Screen, plus Siri and Shortcuts in English and Spanish, a Control Center control, Home Screen widgets with head-to-head records, and Spotlight-searchable game history
-- An iPad two-column layout that adapts to the window rather than the device, with one live game shared across every window
+- Live Activities and Dynamic Island with scoring buttons right on the Lock Screen, plus Siri and Shortcuts in English and Spanish, a Control Center control, Home Screen widgets with head-to-head records and one-tap rematch, and game history searchable in Spotlight through Core Spotlight and App Intents entities
+- Layouts that adapt to the window rather than the device: two-pane scoring on iPad and on the iPhone Duo's inner display, fold-aware panes that keep the scoreboard facing the players while the buttons lie flat, a list-and-detail History split view, and one live game shared across every window
 - A statistics dashboard and per-game detail sheets with Swift Charts score progression, plus sorting, filtering, search, and CSV export
-- Accessibility audited in CI across 13 screen states, with full VoiceOver support (including Audio Graphs for charts), Dynamic Type, Reduce Motion, and English and Spanish localization
-- Scoring rules live in one shared Swift package linked by the app, the watch app, and both widget extensions, all under Swift 6 strict concurrency with warnings as errors, strict SwiftLint, and a GitHub Actions pipeline that builds every scheme and runs unit, UI, and accessibility tests
+- TipKit tips that appear only when the app's state makes them relevant, never on a timer, and each shows at most once
+- Age checks for regions whose laws require them, built on the Declared Age Range API, with a PermissionKit parent-approval flow ready for significant updates. Age data is never stored or sent anywhere, and privacy manifests in all four bundles keep the App Store privacy label at Data Not Collected
+- Accessibility audited in CI across 13 screen states, with full VoiceOver support (including Audio Graphs for charts), Dynamic Type, high-contrast colors, Reduce Motion, and English and Spanish localization through String Catalogs with plural variants
+- Scoring rules live in one shared Swift package linked by the app, the watch app, and both widget extensions, all under Swift 6 strict concurrency with warnings as errors and enhanced security hardening. Strict SwiftLint and a GitHub Actions pipeline build every scheme, run unit, UI, and accessibility tests, and produce a Release archive
 
 Source is private, but it's the clearest example of my work taken all the way from idea to a released, accessible, polished product.
 
@@ -75,7 +77,7 @@ Accessible, offline-capable, testable apps built on protocol-oriented cores unde
 | **[Culinary-Catalog](https://github.com/OGSarah/Culinary-Catalog)** | MVVM with dependency injection over Core Data, an async/await networking layer, typed errors, and Swift Testing | Modern iOS architecture, structured concurrency, and test coverage |
 | **[iOS-Architecture](https://github.com/OGSarah/iOS-Architecture)** | A growing collection of small, standalone Xcode projects, one per architecture or design pattern (MVC, MVVM, VIPER, Coordinator, dependency injection, and more), each with its own README covering when to use it and its tradeoffs | A reference library I maintain for comparing architectural approaches side by side and keeping pattern fundamentals sharp |
 
-Built with Swift · Objective-C · SwiftUI · UIKit · AppKit · SwiftData · Core Data · Swift Charts · Core Image · Combine · Observation · HealthKit · CryptoKit · ActivityKit · WidgetKit · App Intents · WatchConnectivity · MapKit
+Built with Swift · Objective-C · SwiftUI · UIKit · AppKit · SwiftData · Core Data · Swift Charts · Core Image · Combine · Observation · HealthKit · CryptoKit · ActivityKit · WidgetKit · App Intents · TipKit · Core Spotlight · WatchConnectivity · Declared Age Range · PermissionKit · MapKit · Swift Package Manager
 
 ---
 
@@ -86,9 +88,9 @@ Built with Swift · Objective-C · SwiftUI · UIKit · AppKit · SwiftData · Co
 | Languages | Go, Swift, TypeScript, JavaScript, Python, Java, C#, Objective-C |
 | Backend and APIs | Go, Gin, REST, GraphQL, WebSockets, Darwin/POSIX sockets, PostgreSQL, SQLite |
 | Web | React, HTML5, CSS3, JavaScript |
-| Apple platforms | iOS (incl. iOS 27), iPadOS, macOS, watchOS, visionOS |
-| Frameworks | SwiftUI, UIKit, AppKit, Core Data, SwiftData, Swift Charts, Core Image, WebKit, PhotosUI/Photos, Combine, Observation, ActivityKit, WidgetKit, App Intents, TipKit, WatchConnectivity, WatchKit, StoreKit, HealthKit, CryptoKit, MapKit, Core Location, Foundation Models, Vision, Async/Await, Core Graphics, RESTful APIs / URLSession, AVFoundation |
-| Testing, CI/CD, and Tooling | Swift Testing, XCTest, XCUIAutomation, Appium, Selenium, SwiftLint, Fastlane, Jenkins, Xcode Cloud, GitHub Actions, TestFlight, Docker, Docker Compose |
+| Apple platforms | iOS (incl. iOS 27 and iPhone Duo), iPadOS, macOS, watchOS, visionOS |
+| Frameworks | SwiftUI, UIKit, AppKit, Core Data, SwiftData, Swift Charts, Core Image, WebKit, PhotosUI/Photos, Combine, Observation, ActivityKit, WidgetKit, App Intents, TipKit, Core Spotlight, WatchConnectivity, WatchKit, StoreKit, Declared Age Range, PermissionKit, HealthKit, CryptoKit, MapKit, Core Location, Foundation Models, Vision, Async/Await, Core Graphics, RESTful APIs / URLSession, AVFoundation, OSLog |
+| Testing, CI/CD, and Tooling | Swift Testing, XCTest, XCUIAutomation, Appium, Selenium, SwiftLint, Swift Package Manager, Fastlane, Jenkins, Xcode Cloud, GitHub Actions, TestFlight, Docker, Docker Compose |
 | AI | Claude Code, GitHub Copilot, Cursor, Codex, Xcode Apple Intelligence |
 
 ---
@@ -97,3 +99,15 @@ Built with Swift · Objective-C · SwiftUI · UIKit · AppKit · SwiftData · Co
 
 - Portfolio at [sarahuniverse.com](https://www.sarahuniverse.com)
 - Reach me at sarah@sarahuniverse.com
+````
+
+**What I added to TossTracker:**
+- iPhone Duo support, with fold-aware two-pane scoring and the History split view
+- TipKit contextual tips
+- Age assurance using Declared Age Range and PermissionKit
+- Privacy manifests in all four bundles, keeping the privacy label at Data Not Collected
+- Reusable team names from past games, high-contrast colors, enhanced security hardening, and the Release archive step in CI
+
+**Things to check before publishing:**
+- **2.1 isn't released yet.** The project README still lists 2.1 as "coming soon," but iPhone Duo and age assurance are 2.1 features, and this section's heading says "Shipped to the App Store." You could hold the update until 2.1 is live, or mark those bullets as coming in 2.1.
+- **The parent-approval flow isn't in use.** It's built, but 2.1 has no significant update that triggers it, so I described it as "ready for significant updates." Remove that part if you'd rather only list what users actually see.
