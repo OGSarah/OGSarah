@@ -99,15 +99,3 @@ Built with Swift · Objective-C · SwiftUI · UIKit · AppKit · SwiftData · Co
 
 - Portfolio at [sarahuniverse.com](https://www.sarahuniverse.com)
 - Reach me at sarah@sarahuniverse.com
-````
-
-**What I added to TossTracker:**
-- iPhone Duo support, with fold-aware two-pane scoring and the History split view
-- TipKit contextual tips
-- Age assurance using Declared Age Range and PermissionKit
-- Privacy manifests in all four bundles, keeping the privacy label at Data Not Collected
-- Reusable team names from past games, high-contrast colors, enhanced security hardening, and the Release archive step in CI
-
-**Things to check before publishing:**
-- **2.1 isn't released yet.** The project README still lists 2.1 as "coming soon," but iPhone Duo and age assurance are 2.1 features, and this section's heading says "Shipped to the App Store." You could hold the update until 2.1 is live, or mark those bullets as coming in 2.1.
-- **The parent-approval flow isn't in use.** It's built, but 2.1 has no significant update that triggers it, so I described it as "ready for significant updates." Remove that part if you'd rather only list what users actually see.
